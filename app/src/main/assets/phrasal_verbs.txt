@@ -759,7 +759,7 @@ run to; Whenever Brian got into financial trouble, he ran to his parents to ask 
 run up; I hope the company reimburses us as soon as we get back. We’ve run up quite a large bill at the hotel since we arrived.; How did they manage to run such a huge bill up at the hotel? Did they buy it?; 
 run up against; We’ve run up against some technical problems in the factory, so we’ll have to put back some of our product delivery dates.; We’ve run up against some strong competition from foreign producers.; (be) faced with, up against, run into
 rush into; When you’re investing your savings, don’t rush into anything. Get all the information and advice you can before making any decisions.; She keeps rushing into new relationships and getting hurt.; 
-save up; My daughter is saving up for a new mobile phone. She’s already got over a hundred dollars.; People used to save up to buy something, but now they get things on credit.; 
+save up (for sth); My daughter is saving up for a new mobile phone. She’s already got over a hundred dollars.; People used to save up to buy something, but now they get things on credit.; 
 scrape through; He was a lazy student in university and only just scraped through the final exams. He very nearly failed.; Our team just scraped through to the second round of matches.; 
 scrape together; He’s a lazy man and doesn’t work much, so he sometimes has trouble scraping together enough money to pay the rent.; I scraped enough money together to start my own company.; 
 screw up (informal); Jim really screwed up this time. We paid a lot of money for a newspaper advertisement and he put the wrong phone number in it!; If Jim screws up one more time, I’ll have to let him go and hire someone else.; mess up, slip up
@@ -775,7 +775,7 @@ see through; Don’t worry about money. We’ll give you enough to see you throu
 see to; The organising committee asked Gerard to make an advertisement for the next seminar and he said he’d see to it right away.; That’s a nasty cut. You’d better go to the hospital and have it seen to.; attend to
 seek out; When her husband was diagnosed with cancer, she decided to seek out the world’s top cancer specialists to treat him.; We were advised to seek out the most experienced lawyers we could find.; look for
 sell off; The company had to sell off some of its assets in order to pay off its debts.; The company’s owner sold his own assets off to pay his company’s debts.; 
-sell out; The nearest shop had sold out of bread, so she had to go to another one further away to get some.; If our retailers are selling out of stock, they need more frequent deliveries.; run out
+sell out (of sth); The nearest shop had sold out of bread, so she had to go to another one further away to get some.; If our retailers are selling out of stock, they need more frequent deliveries.; run out
 send back; The book I ordered arrived in the mail, but it wasn’t in good condition so I sent it back and now I’m waiting for the replacement.; Too many orders are sent back damaged, so we’ll strengthen our packaging.; 
 send for; If someone gets hurt in the factory, send for an ambulance and a doctor straight away. You don’t need permission from anyone first.; Tell the job applicants to wait in reception until someone sends for them.; 
 send off; If you send off your application forms by registered mail today, they should get to the universities in two or three days.; Make sure you send the orders off by Friday at the latest.; mail out
@@ -797,7 +797,7 @@ settle down; Dad did a lot of travelling when he was young, but after meeting my
 settle for; The workers settled for a ten-dollar wage rise and ended their strike, even though some of them wanted to hold out for more.; We’ll have to settle for second place this time, but we’ll beat them next time.; 
 settle in / into; My kids weren’t happy in their new school at first, but they’ve settled in now and say they like it.; The new staff have settled into their jobs and seem happy working here.; 
 settle on; They were thinking of going to Japan for a holiday, but after realising how expensive it’d be they settled on a trip to Thailand instead.; We haven’t settled on a name for the puppy yet, but we’ll pick one soon.; decide on
-settle up; Bob is an honest guy. When his company went broke, he sold his own house in order to settle up some of his company’s debts.; We’re checking out today so we’ll settle up as soon as the bill’s ready.; pay off (used for but not for bills)
+settle up (with sb); Bob is an honest guy. When his company went broke, he sold his own house in order to settle up some of his company’s debts.; We’re checking out today so we’ll settle up as soon as the bill’s ready.; pay off (used for but not for bills)
 shake off; One of our players twisted his ankle, but he kept running and managed to shake off the injury and keep on playing.; He doesn’t often get sick, and even when he does he shakes it off quickly.; get over
 shake up; Jane was in a car accident this morning. She wasn’t hurt, but it really shook her up and she’s taking the day off work to get over the shock.; Luckily no-one was hurt in the storm, but it shook up a lot of people.; 
 shake up; After taking over the company, the new manager is shaking things up. She’s laid off some staff and set clear performance goals for the others.; She’s good at shaking up administrations and revitalising companies.; 
@@ -806,17 +806,17 @@ shoot down; The enemy shot down one of our fighter jets. The pilot bailed out an
 shop around; If you need a new phone, shop around to find the best price. Don’t just buy one from the first shop you come to.; Shopping around is a good way to find cheap prices and save money.; look around
 show off; Arnold must have been doing some bodybuilding at the gym. We saw him showing off his new muscles at the pool.; Terry invited his friends over to show his new apartment off.; 
 show off; The boys in the band enjoy playing music, but they like showing off to all the cute girls in the audience even more.; If her kids show off, she says it’s cute. If other kids show off, it annoys her.; 
-show up (informal); Once the word was out, a lot of Aaron’s old school friends showed up at his birthday party.; Many people showed up at the product launch because of the free drinks.; turn up
+show up (at sth) (informal); Once the word was out, a lot of Aaron’s old school friends showed up at his birthday party.; Many people showed up at the product launch because of the free drinks.; turn up
 shut down; The government tried to shut down the illegal drugs trade, but corruption in state agencies made it very difficult.; The police shut the bar down for serving drinks to underage customers.; close down
 shut off; Why didn’t they make very sure someone had shut off the power before trying to fix the electrical wiring?; I can smell gas. Somebody must have forgotten to shut it off.; turn off
-shut out; It’s very bright in here. Would you mind if I closed the curtains to shut out the sunlight?; She was so angry with him that she shut her husband out of the house.; keep out
+shut out (of sth); It’s very bright in here. Would you mind if I closed the curtains to shut out the sunlight?; She was so angry with him that she shut her husband out of the house.; keep out
 shut up (impolite); There were some selfish people in the cinema who wouldn’t stop talking. They made me so angry that I told them to shut up or get out.; Can you please find a way to shut your dog up? I can’t sleep when it barks.; pipe down (inf), down
 shut up; Every evening at 8 o’clock he shuts up his shop and goes to the pub to meet his friends.; They’ve shut the building up for the weekend, so we can’t get in until Monday.; 
 sign away; Many musicians were ripped off when managers and record companies talked them into signing away the rights to their music.; He claims he was misled by a lawyer into signing his parental rights away.; 
-sign off; At the end of his TV show, Larry King used to sign off by saying, ‘See ya later, alligator.’; I sign off emails with ‘Cheers’, but for letters I often use ‘Best regards’.; 
+sign off (with sth/by doing sth); At the end of his TV show, Larry King used to sign off by saying, ‘See ya later, alligator.’; I sign off emails with ‘Cheers’, but for letters I often use ‘Best regards’.; 
 sign on; Angie loves teaching English and she’s just signed on for another year’s work in her school.; Have they managed to sign someone on to do the job yet, or not?; sign up
 sign up; Liverpool Football Club has just signed up three new players for next season.; The army’s had trouble signing new recruits up since the war began.; sign on
-sing along; I’ll sing a song, but only if everyone else sings along with me.; We had a great time singing along with some of our favourite songs.; 
+sing along (with sb); I’ll sing a song, but only if everyone else sings along with me.; We had a great time singing along with some of our favourite songs.; 
 sink in / into; When I told my wife that we’d won the lottery, she sat there staring. But when it finally sank in, she started clapping and screaming.; It took a while for what she’d said to sink into my tired, old brain.; 
 sit around; Sometimes Ben watches his cat and the way it just sits around all day looking content, and he thinks it must nice being a cat.; Does he really think he’d be happy just sitting around all day?; hang around, around
 sit back; We can’t just sit back and wait for other people to solve the problem of global warming. We all have to do whatever we can to help.; He thinks managers just sit back and tell other people to do all the work.; sit around
@@ -837,7 +837,7 @@ sort out; My files were in a mess, so I spent an hour sorting them out and putti
 sort out; Who’s sorting out everything for the seminar, like the venue, the speakers, catering and everything else that needs to be taken care of?; Jenny’s sorting out the venue and Sue’s sorting out guests and schedules.; figure out, work
 spark off; Our players were already angry, so when our captain got kicked again it sparked off a fight with the other team’s players.; Police sparked the riots off by shooting an innocent young boy.; set off
 speak for; I can’t speak for the other teachers, but I’d love to try a new textbook. You’d better ask the others before you make a decision, though.; I’m sure I speak for everyone when I say we deserve bigger bonuses.; 
-speak out; If you are treated unfairly, you should speak out. If you don’t speak out, nobody will know about it and nothing will be done.; We tell staff to speak out about any work-related problems they have.; 
+speak out (about sth); If you are treated unfairly, you should speak out. If you don’t speak out, nobody will know about it and nothing will be done.; We tell staff to speak out about any work-related problems they have.; 
 speak up; I’m sorry, but I’m a little bit deaf. Would you mind speaking up a bit, please?; You’ll have to speak up if you want to be heard in these noisy meetings.; 
 speed up; We have to drive slowly around town, but when we get on the freeway we can speed up.; We’ll have to speed production up if we want to fill this order on time.; 
 spell out (informal); Our teacher spells out the importance of learning phrasal verbs because he thinks some textbooks don’t emphasise them enough.; They spell everything out in simple English to make sure we all understand.; 
@@ -851,15 +851,15 @@ stand down; The report on his abuse of power was so damaging that the president 
 stand for; The letters ‘CEO’ stand for Chief Executive Officer. What do the letters ‘UN’ stand for?; Do the letters ‘PR’ stand for ‘public relations’ or ‘public relationships’?; 
 stand for; The Republicans say they stand for traditional family values, but Bill says they really stand for the interests of large corporations.; The Democrats say they stand for social justice and civil rights.; 
 stand for; Our boss won’t stand for workers being late. He tells us we’ll get fired if we don’t get to work on time.; She said she won’t stand for laziness or cheating among her students.; put up with
-stand in; Our teacher couldn’t come today, so the school had to find another teacher to stand in for her.; I can’t chair today’s meeting, so I was hoping you’d stand in for me.; fill in, sit in for
+stand in (for sb); Our teacher couldn’t come today, so the school had to find another teacher to stand in for her.; I can’t chair today’s meeting, so I was hoping you’d stand in for me.; fill in, sit in for
 stand out; His green hair makes him really stand out. If he’s in a crowd, it’s easy to pick him out.; We need packaging that will stand out and be easy to see in shops.; stick out
 stand up; The students stand up when their teacher comes in, and they sit down again after she sits down.; In many countries, it’s customary to stand up for the national anthem.; get up
 stand up for; The boss blamed Jenny for the mistake, but her friends stood up for her and said it wasn’t her fault.; The workers stand up for each other if anyone is accused of doing wrong.; back (sb) up, by
 stand up to; Our son wants to learn Thai boxing so he can stand up to other kids at school who try to bully him.; Jim is very dominating, so other workers have to learn to stand up to him.; 
-start off; Madonna started her concert off with a really great new song that had everyone up on their feet dancing.; Before the presentations, Helen started off with a brief company history.; kick off (inf)
+start off (with sth); Madonna started her concert off with a really great new song that had everyone up on their feet dancing.; Before the presentations, Helen started off with a brief company history.; kick off (inf)
 start out; Julia started out as an English teacher in a small elementary school, and now she’s the principal of a famous secondary school.; The company started out with just three workers, but now it has over fifty.; start off
 start up; One way to get rich is by starting companies up and then selling them once they’ve started making money.; I’m tired of working for other people, so I’m starting up a company.; set up
-stay away; He told his children to stay away from the dog because he knew it was dangerous and might bite them.; If the boss is in a bad mood, try to stay away from him if possible.; keep away from
+stay away (from sth/sb); He told his children to stay away from the dog because he knew it was dangerous and might bite them.; If the boss is in a bad mood, try to stay away from him if possible.; keep away from
 stay on; We were having such a great time in Indonesia that we decided to stay on for another week instead of going straight to Malaysia.; She decided to stay on in the job and keep working there for another year.; 
 stay up; My son stayed up very late last night studying for an exam. He didn’t get to bed until three o’clock.; Jeff is sleepy today. He stayed up late last night working on his website.; 
 step down; The team’s manager stepped down after ten years in the job. He was getting older and he knew it was time for a younger person to take over.; It’s time I stepped down and let a younger person with new ideas take over.; stand down, out
@@ -868,23 +868,23 @@ step out; During the meeting, Bob stepped out into the corridor with the manager
 step up; Airlines stepped up security after the hijackings. They are more careful now when they check passengers and luggage.; We need to step our marketing efforts up and do more to boost sales.; beef up
 stick at (informal); Learning English isn’t easy, but don’t give up. Stick at it and in the end you’ll be glad you did.; It’ll take time to make a profit, but if we stick at it we’ll succeed eventually.; keep at
 stick by; Suzie’s a very loyal friend. If you have a problem, she’ll stick by you and help you out as much as she can.; The company stuck by him while he was treated for his alcohol problem.; back (sb) up
-stick out; I knew he had a gun. I could see it sticking out of his pocket.; He tripped over a small pipe that was sticking out of the wall.; jut out
+stick out (of sth/from sth); I knew he had a gun. I could see it sticking out of his pocket.; He tripped over a small pipe that was sticking out of the wall.; jut out
 stick out; When I was in Nigeria, I really stuck out. Nearly everywhere I went I was the only white person around.; The bright packaging will make it stick out on the supermarket shelf.; stand out
 stick to; If a diet’s working well and you’re losing weight, you can stick to it. But if it’s also making you feel unwell, you should stop it and see a doctor.; You have to stick to the marketing budget, so spend the money wisely.; keep to, stick (inf)
 stick with (informal); The team won last week, so they’re going to stick with the same players for this week’s game.; Most people have trouble sticking with exercise programs and soon quit.; keep to, stick to
 stir up; The government said a few troublemakers stirred the crowd of protesters up and made them attack the police.; Logging in the forest near their village stirred up anger in the local people.; whip up
-stock up; Before the hurricane came, people went shopping to stock up on food in case they couldn’t leave their homes for a few days.; The price of paper’s going up soon, so let’s stock up while it’s still cheap.; 
+stock up (on sth); Before the hurricane came, people went shopping to stock up on food in case they couldn’t leave their homes for a few days.; The price of paper’s going up soon, so let’s stock up while it’s still cheap.; 
 stop by; We’re driving up to Washington, and on the way we’ll stop by my aunt’s house in Baltimore.; He often stops by a cake shop on his way home to get treats for his kids.; call on, drop by stop off (at)
-stop off; We’re driving down to London, and on the way we’ll stop off at my friend’s house in Cambridge.; I’ll stop off at the library on the way to work and drop the books off.; call on, drop by stop by
+stop off (at sth); We’re driving down to London, and on the way we’ll stop off at my friend’s house in Cambridge.; I’ll stop off at the library on the way to work and drop the books off.; call on, drop by stop by
 stop over; We’re going to China, and we’ll be stopping over in Hawaii for a couple of days on the way.; I’d love to stop over in Paris for a day but I won’t have enough time.; stop off
-storm out; The safety officer got angry when his request for better equipment was turned down, and he stormed out of the meeting.; She was so angry that she slammed the door as she stormed out of the room.; 
+storm out (of sth); The safety officer got angry when his request for better equipment was turned down, and he stormed out of the meeting.; She was so angry that she slammed the door as she stormed out of the room.; 
 straighten out; There’s been a misunderstanding with one of our customers, so we’ll have a meeting with them to straighten everything out.; There’s something I need to straighten out before I sign the contract.; clear up, iron sort out
 strip off; It was a hot night, and no one else was around, so we stripped off and swam naked in the pool.; It was very hot when the air conditioner broke so we stripped our shirts off.; 
 sum up; Before he’d finished his lecture, Professor Dumbledoor summed up by repeating some of his main points.; After summing his ideas up, the speaker answered some questions.; 
 switch off; Who forgot to switch off the lights before they left the house this morning?; I don’t usually switch my computer off, but it goes to sleep itself sometimes.; turn off
 switch on; Don’t switch on the power until you’re sure nobody is touching the electrical wiring. Make sure you keep it switched off until then.; Someone forgot to switch the answering machine on last night.; turn on
 tail off; At first the new software sold very well, but after a few months sales tailed off and now it hardly sells at all.; Replies to the newspaper ad soon tailed off, and then stopped altogether.; die down
-taken aback; When my wife was told she’d been elected captain of her golf club, she was genuinely taken aback. She really hadn’t expected to be elected.; I was taken aback by the surprising news that I’d been transferred overseas.; 
+taken aback (by sth); When my wife was told she’d been elected captain of her golf club, she was genuinely taken aback. She really hadn’t expected to be elected.; I was taken aback by the surprising news that I’d been transferred overseas.; 
 take after; Most people say the boy takes after his father more than his mother. Even though he has his mother’s blue eyes, he looks more like his father.; She takes after mum in looks, but her personality is more like dad’s.; 
 take apart; Before he painted his bicycle, he took it apart so he could paint each part separately.; It’s usually easier to take apart something than to put it back together.; 
 take away; The waiters took away the dirty dishes and wiped down the table before serving our desserts and coffee.; Would you like to eat your meal here or do you want to take it away?; 
@@ -903,8 +903,8 @@ take off; Sales of the book were slow at first, but they really took off after i
 take on; Our production manager says we’ll have to take on twenty more factory workers to make enough stock for the New Year sales.; Her schedule is full, so she can’t take any more students on just now.; 
 take on; Chelsea Football Club takes on Liverpool in this week’s Match of the Day. Which team will you be going for?; In the 90’s, Google took Yahoo on in the battle to be the top search engine.; 
 take out; Maria wants to buy an apartment, so she’s going to talk to her bank manager about taking a loan out to pay for it.; Travellers usually take out health insurance if they’re going overseas.; 
-take out; I’ve got a rotten tooth and my dentist is going to take it out tomorrow. I hope it doesn’t hurt too much!; After taking her purse out of her handbag, she took money out of her purse.; 
-take out; David is taking his boyfriend out to dinner in a famous Japanese restaurant tonight.; Can you remember the first time you took someone out on a date?; ask out
+take out (of sth); I’ve got a rotten tooth and my dentist is going to take it out tomorrow. I hope it doesn’t hurt too much!; After taking her purse out of her handbag, she took money out of her purse.; 
+take out (sb to sth for sth); David is taking his boyfriend out to dinner in a famous Japanese restaurant tonight.; Can you remember the first time you took someone out on a date?; ask out
 take out on; Bob often gets angry with his boss, but he can’t do anything about it so he goes home and takes his anger out on his wife by yelling at her.; He sometimes takes his frustrations out on his dog by giving it a little kick.; 
 take over; The company’s new owner will take over next month, but until he does the current manager will be in charge.; We’re still looking for someone to take over from Lee when he retires.; 
 take to; The kids didn’t like their new teacher at first, but they’ve taken to him since they started using games and having fun in his classes.; My wife has recently taken to gardening in a big way. She loves it!; 
@@ -913,17 +913,17 @@ take up; We’re selling the grand piano because it’s much too big for our new
 take up; If we can’t finish the job today, we’ll stop and take it up again in the morning.; The committee will take up the issue again when they’ve got more details.; 
 take up; These jeans fit well around the waist, but they’re a bit too long. If I buy them, will you t ake them up for me?; The skirt was too long but she said she could take it up herself at home.; 
 take up on; You should take Miguel up on his offer to help you out with your website. I’ve seen one of his sites and it looks pretty good.; Let’s take Jenny up on her invitation to stay at her beach house.; 
-talk back; My son gets into trouble for speaking impolitely to his teachers. They say he talks back to them when they ask him to do something.; Most students in Asia don’t talk back to their teachers or speak rudely.; answer back
+talk back (to sb); My son gets into trouble for speaking impolitely to his teachers. They say he talks back to them when they ask him to do something.; Most students in Asia don’t talk back to their teachers or speak rudely.; answer back
 talk down to; I hate the way Helen talks down to our cleaner. It sounds like she thinks she’s talking to a child or someone with brain damage.; Do you ever talk down to people just because they’re poorer than you?; look down on assumes superiority)
-talk into; Miyoko didn’t want to join the English class, but Sue talked her into it by saying it’d help her get a good job in the future.; He told the judge his boss talked him into making the false tax claims.; talk round, around
-talk out of; His mother tried to talk Nathan out of joining up and becoming a soldier, but he wouldn’t change his mind. He thought it was his duty.; Once Lei has made up her mind, it’s hard to talk her out of doing something.; 
+talk into (sth/doing sth); Miyoko didn’t want to join the English class, but Sue talked her into it by saying it’d help her get a good job in the future.; He told the judge his boss talked him into making the false tax claims.; talk round, around
+talk out of (sth/doing sth); His mother tried to talk Nathan out of joining up and becoming a soldier, but he wouldn’t change his mind. He thought it was his duty.; Once Lei has made up her mind, it’s hard to talk her out of doing something.; 
 talk round; Bob says his wife votes Republican. He’s tried to talk her round to voting for the Democrats, but she won’t change her mind.; It took a while, but we finally talked him round and he agreed to help out.; bring around, into
 talk through; If you have trouble setting up your internet connection, call the service line and a technician will talk you through it on the phone.; If he has problems at work, he talks through the issues with his friends.; 
 tear apart; When the bomb exploded, it tore the car apart and left behind a terrible scene of smoking wreckage and burnt remains.; Nothing tears more marriages apart than one partner’s abuse of trust.; 
 tear down; They’re going to tear down our beautiful old church and put up another shopping mall.; Many people protested against the plan to tear their old market down.; knock down, down
 tear up; After she read the letter from her boyfriend, she tore it up into little pieces and then she burst into tears.; The angry workers tore up their work contracts in front of the TV cameras.; 
-tell apart; All the puppies look the same to me. How do you tell them apart?; How do you tell real banknotes apart from counterfeit ones?; 
-tell off; My swimming coach told me off whenever I got to training late. He’d yell and say he’d kick me off the team if I ever came late again.; Our boss told us off for not being creative enough in our work.; lay into (inf)
+tell apart (from sb/sth); All the puppies look the same to me. How do you tell them apart?; How do you tell real banknotes apart from counterfeit ones?; 
+tell off (sb for doing sth); My swimming coach told me off whenever I got to training late. He’d yell and say he’d kick me off the team if I ever came late again.; Our boss told us off for not being creative enough in our work.; lay into (inf)
 think of; What did you think of the movie? Was it good, or not?; Find out what our TV subscribers think of the new programming ideas.; make of
 think over; Ted was offered a new job today. He says he’ll think it over carefully before deciding whether to take it or not.; Take your time to think things over before coming to a decision.; reflect on, think
 think through; The judge told the members of the jury to think the case through carefully before coming to a decision.; He didn’t think through the consequences of his action before doing it.; reflect on, think
@@ -933,7 +933,7 @@ throw in (informal); It’s always a good idea to throw something in for free to
 throw up; Jim drank too much and threw up in Jenny’s car while she was driving him home. She made him clean up the mess himself.; I saw a doctor after I’d thrown up my lunch. He said I had food poisoning.; 
 tidy up; Most of the time our house is messy, but if we’re expecting guests we tidy up and it’s clean and neat for a day or two.; Their mum told the boys to tidy themselves up before going shopping.; clean up
 tie up; My little girl has just learned how to tie up her shoelaces. She’s so proud of herself that she’s showing everyone how she does it.; After negotiating for several days, we finally tied up the deal.; do up (for belts, buttons, etc.)
-tie up; The new CEO wanted to spend his time reorganizing the company, but he kept getting tied up with day-to-day issues instead.; She’ll be tied up all morning, but she can see you after lunch.; 
+tie up (get with sth); The new CEO wanted to spend his time reorganizing the company, but he kept getting tied up with day-to-day issues instead.; She’ll be tied up all morning, but she can see you after lunch.; 
 tie up; You shouldn’t tie all your money up in one company’s stock. It’s better to spread it around and buy stocks in several companies.; Her money was tied up in long-term investments, so she was short of cash.; invest in
 tip off; The police searched the girl’s bag and found illegal drugs. Somebody had tipped them off and told them she was carrying cocaine.; Tom tips off his friends when he hears about stocks expected to rise.; 
 tone down; David used to swear a lot in the office, but his boss told him to tone the language down and now he swears a lot less.; The director toned down the violence so the movie could get a family rating.; 
@@ -944,7 +944,7 @@ toy with; Tom’s been toying with the idea of going back to university to study
 track down; We need to track down every email we’ve ever received from this company. Do you think we can find them all?; It took the police a month to track the bank robbers down and arrest them.; hunt down
 try on; Those jeans look too big for you. Did you try them on before you bought them?; It’s hard to find a place to try on jeans when you buy them at a market.; 
 try out; You can download the software and try it out. If it works well and does what you need it to do, then you can buy it.; Try out your new jokes on the office staff and see if they laugh.; 
-tune in; Every morning while I’m driving to work I tune in to FM radio 99.5 and listen to the latest hit songs.; I loved tuning in to radio broadcasts of the football when I was a kid.; listen in
+tune in (to sth); Every morning while I’m driving to work I tune in to FM radio 99.5 and listen to the latest hit songs.; I loved tuning in to radio broadcasts of the football when I was a kid.; listen in
 turn against; The fans used to like the new coach, but they turned against him when the team started losing lots of games. Some even booed him.; Even his family turned against him when he started beating his wife.; go against
 turn around; The company’s new CEO claims he’ll be able to turn the company around and make it profitable again within two years.; Her election campaign turned around when she did well in a big debate.; 
 turn away; We wanted to look around a classy hotel we saw, but we were turned away by the doorman because we were wearing shorts and sandals.; The embassy official turned him away because he didn’t have any ID.; 
@@ -957,17 +957,17 @@ turn off; Don’t forget to turn off the air conditioner before you leave the ho
 turn on; Whoever gets to the office first in the morning has to turn on the air conditioning.; The first thing the kids do when they get home from school is turn the TV on.; put on, switch
 turn out; Don’t forget to turn out the lights before you go to bed.; I didn’t turn the lights out because I fell asleep while watching TV.; turn off, switch
 turn out; They weren’t sure if a holiday in Cambodia was a good idea, but it turned out to be a great experience, especially visiting Angkor Wat.; The seminar turned out better than we’d expected. It was a great success.; work out, pan
-turn out; Lots of people turn out to see the Mardi Gras parade in New Orleans every year.; Not many people turned out to watch the golf because of the rain.; come along, up (inf), turn up
+turn out (to sth/to do sth); Lots of people turn out to see the Mardi Gras parade in New Orleans every year.; Not many people turned out to watch the golf because of the rain.; come along, up (inf), turn up
 turn out; If we get the new production machines we could turn out over 1000 units a day instead of the 500 a day we produce now.; Now we turn our products out in half the time it used to take.; crank out (inf; fast production)
 turn over; The teacher told the students to turn over their exam papers and begin work.; Cook the steak on one side for about 5 minutes and then turn it over.; 
-turn to; After his business failed, David turned to his father for help and advice.; A lot of people turn to religion for peace of mind when life gets difficult.; resort to
+turn to (sb for sth); After his business failed, David turned to his father for help and advice.; A lot of people turn to religion for peace of mind when life gets difficult.; resort to
 turn up; I can’t hear the TV. Could you turn it up, please?; It’s too cold in here. Would you mind if I turned up the heater?; 
-turn up; Thousands of people turned up to see the parade and watch the fireworks.; Did you expect reporters to turn up at the court to follow the case?; come along, up, turn out
-wait around; Doctors sometimes get behind schedule and their patients have to wait around for a long time before seeing them.; Our flight was delayed, so we had to wait around in the airport for hours.; hang around, sit
+turn up (at/to sth/to do sth); Thousands of people turned up to see the parade and watch the fireworks.; Did you expect reporters to turn up at the court to follow the case?; come along, up, turn out
+wait around (for sth/sb); Doctors sometimes get behind schedule and their patients have to wait around for a long time before seeing them.; Our flight was delayed, so we had to wait around in the airport for hours.; hang around, sit
 wait on; One of the staff waiting on guests at the presidential dinner spilled wine on the president’s wife. He lost his job.; The CEO has a personal assistant who waits on him ‘hand and foot’.; 
-wait up; I’ll be working late tonight and I’m not sure what time I’ll be getting home, so don’t wait up for me. Just go to bed at the usual time.; She waited up most of the night for her teenage daughter to come home.; stay up
+wait up (for sb); I’ll be working late tonight and I’m not sure what time I’ll be getting home, so don’t wait up for me. Just go to bed at the usual time.; She waited up most of the night for her teenage daughter to come home.; stay up
 wake up; If Bobby’s still asleep at 7 o’clock, could you wake him up and make sure he gets up? He’s got to catch the bus at 8.15.; Neil fell asleep in the seminar so I poked him in the ribs and he woke up.; 
-walk out; He didn’t try to work on the problems he had in his marriage. He just walked out on his family and never came back.; She walked out when her husband beat her, and she’s never been back.; run out on
+walk out (on sb/of sth); He didn’t try to work on the problems he had in his marriage. He just walked out on his family and never came back.; She walked out when her husband beat her, and she’s never been back.; run out on
 ward off; The economic recession destroyed many companies, and many others had to ward the effects off by reducing costs and limiting expenditure.; Many people believe that vitamin C can ward off the common cold.; fend off, fight
 warm up; His wife left some food in the oven for him to warm up when he got home.; It’s freezing at night in the desert, but it warms up when the sun comes up.; heat up
 warm up; Before the game, the players warmed up by jogging and doing some stretching exercises.; The choir did some vocal exercises to warm up before the concert.; 
@@ -976,24 +976,24 @@ wash down; We had a delicious salmon steak with salad and washed it down with a 
 wash out; The rain has washed out the Wimbledon tennis final, but it’ll carry on in the morning unless rain washes it out again.; This year’s company picnic was washed out by a sudden rain storm.; 
 wash up (Brit/Aust); You cooked the meal, so if you show me where the dishwashing liquid is, I’ll wash up.; One of the jobs the kids do at home is washing up the dishes after dinner.; 
 wash up (Am); Your hands and face are dirty. Go to the bathroom and wash up or you won’t get any dinner!; I have trouble getting my son to wash up before meals. He’s a lazy boy.; clean (yourself)
-watch out; Watch out! There’s a car coming! Get off the road.; Watch out for people on crowded buses who try to steal your wallet.; look out
+watch out (for sth/sb); Watch out! There’s a car coming! Get off the road.; Watch out for people on crowded buses who try to steal your wallet.; look out
 water down; The newspaper didn’t want to be sued, so its corruption report was watered down and no politicians were accused of committing crimes.; The comedian had to water his act down for TV to make it less offensive.; tone down
 wear down; Using lots of punches to the body, the champion boxer gradually wore down his opponent and eventually won the fight.; The demands of the job wore me down so much that I had to quit.; wear out
 wear off; Nobody will be able to wake her up until the sleeping pills she took wear off.; The excitement of flying for the first time wore off, and Billy went to sleep.; 
 wear out; I don’t usually teach young kids. They wear me out after a while and I get very tired.; She works and takes care of three young kids so she sometimes gets worn out.; 
 wear out; I run ten kilometres every day and wear a pair of running shoes out in two or three months. Then I have to buy a new pair.; Are some products meant to wear out quickly so they’ll need replacing?; 
 weed out; The new government will try to weed corrupt officials out. They’ll arrest them, charge them, and punish them if they’re found guilty in court.; They weed out workers who aren’t performing well, and fire them.; root out
-weigh down; The manager took some time off work because the company’s problems weighed him down and the stress was affecting his health.; He felt weighed down by his responsibilities both at work and at home.; 
-weigh in; After listening to the discussion, Mandy weighed in with some ideas of her own and everyone listened as she shared her thoughts.; Feel free to join in the debate. We all weigh in with our own opinions.; jump in, join in
+weigh down (by sth); The manager took some time off work because the company’s problems weighed him down and the stress was affecting his health.; He felt weighed down by his responsibilities both at work and at home.; 
+weigh in (with sth); After listening to the discussion, Mandy weighed in with some ideas of her own and everyone listened as she shared her thoughts.; Feel free to join in the debate. We all weigh in with our own opinions.; jump in, join in
 weigh up; The judge told the jury to weigh the evidence up carefully before deciding whether the accused man was guilty or innocent.; We weigh up risks and potential benefits before making an investment.; size up
 whip up; There were people at the protest who were paid to whip the crowd up into an angry mood so they’d start fighting and look bad in the media.; Marketing firms try to whip up excitement about products they’re selling.; stir up
 win back; People who gamble often think they can win back money they’ve lost by gambling some more, but it doesn’t usually work that way.; We lost one of our regular customers, but we’re trying to win them back.; get back
 win over; It took a lot of persuasion, but we finally won George over and he’s agreed to help us out.; The lawyer used charm and clever arguments to win over the jury.; talk round, around
 wind down; After selling most of the apartments, they began to wind down their marketing campaign.; They’ll wind down CD production and boost online music distribution.; 
-wind up; If he doesn’t stop making silly mistakes, he’ll wind up losing his job.; If you don’t get a good education, you might wind up in a dull job.; end up, finish
+wind up (doing sth); If he doesn’t stop making silly mistakes, he’ll wind up losing his job.; If you don’t get a good education, you might wind up in a dull job.; end up, finish
 wind up; The chairman looked at his watch and decided it was time to wind up the meeting. He didn’t want to be late for his game of golf.; The judge decided it was time to go home and told the lawyers to wind it up.; wrap up
 wipe out; The government tried to wipe out the mafia, but all they could do was put away a few of the less important members.; Rising sea levels could wipe many low-lying coastal cities out.; 
-wise up; It took a long time, but George finally wised up to the fact that his business was going to fail no matter how hard he worked.; After stress-related illnesses, Tanya wised up and decided to work less.; cotton on (inf)
+wise up (to sth); It took a long time, but George finally wised up to the fact that his business was going to fail no matter how hard he worked.; After stress-related illnesses, Tanya wised up and decided to work less.; cotton on (inf)
 work out; Mark was overweight so he decided to lose weight by going to the gym every day and working out.; Susan doesn’t work out, but she keeps fit by doing yoga and swimming.; 
 work out; Mark’s plan to lose weight didn’t work out as he’d hoped. He hurt his back at the gym and couldn’t do any exercise for weeks.; It didn’t look good at first, but the plan worked out well in the end.; come off, pan turn out
 work out; Mark tried to work out another way to lose weight. His doctor said he should cut out desserts, but Mark said he just couldn’t give them up.; How much would it cost to set up an office in Rio? Can you work it out?; figure out
@@ -1008,7 +1008,7 @@ yell out; It was very noisy in the stadium. Fans were yelling out as loud as the
 zero in on; The police watched many mafia members, and then zeroed in on the godfather’s home, raided it, and arrested him.; After searching for him for months, police zeroed in on a town in Sicily.; close in (on), on
 zip around; Our messenger zips around on his scooter, picking up and dropping off packages and documents.; He says zipping around on a bicycle is faster than using a motorbike.; 
 zip up; Make sure you haven’t forgotten to zip up your fly before you go on stage to give your speech.; She asked me to help her out by zipping her dress up.; do up
-zoom in; Before taking the picture, the photographer zoomed in so he could get a good shot of the girl’s face.; After zooming in on her face and checking the focus, he took the photo.; 
+zoom in (on sth); Before taking the picture, the photographer zoomed in so he could get a good shot of the girl’s face.; After zooming in on her face and checking the focus, he took the photo.; 
 zoom out; Before taking the next picture, the photographer zoomed out so he could get the girl’s whole family in the photograph.; If the text on your monitor is too big, zoom out and it will get smaller.;
 
 barge in; I was talking to my boss when Tom barged in without knocking, interrupting our discussion in front of the whole team.; Sorry to barge in, but I need to ask you something urgent before you leave the office for the day.; interrupt
